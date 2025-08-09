@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  --background: #ffffff;
+  --foreground: #445c4b;
+  --main-color: #53bab5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Lato", sans-serif;
+}
+
+.category .card p {
+  line-height: 19.2px;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  overflow: hidden;
+  flex-grow: unset;
+  height: 38px;
+}
+
+.category .card h2 {
+  line-height: 25px;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  overflow: hidden;
+  flex-grow: unset;
+  height: 50px;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  background-color: var(--main-color);
+  color: #fff !important;
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50%;
+}
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 18px !important;
+}
+.rc-slider-track,
+.rc-slider-tracks {
+  background-color: var(--foreground) !important;
+}
+.rc-slider-handle {
+  border-color: #171717 !important;
+}
+.swiper-backface-hidden .swiper-slide img {
+  max-height: 550px;
+}
+.swiper-container {
+  display: flex;
+}
+.thumbs-swiper {
+  width: 25%;
+  order: -1;
+}
+.main-swiper {
+  width: 70%;
+}
+.thumbs-swiper .swiper-wrapper {
+  flex-direction: column;
+}
+.thumbs-swiper .swiper-slide {
+  height: 150px;
+  width: 150px !important;
+  margin: 10px;
+}
+.swiper-thumbs img {
+  height: 150px !important;
+  object-fit: contain;
+}
+.add-to-cart {
+  background-color: var(--main-color) !important;
+}
+.position-relative {
+  position: relative;
+  padding: 10px 30px;
+}
+.join {
+  gap: 20px;
+}
+.join .join-item {
+  background: #fff !important;
+  color: var(--foreground);
+  border-radius: 5px;
+}
+.join .join-item.btn-active {
+  border-radius: 5px;
+  color: #fff;
+  background: var(--foreground) !important;
+}
+.input {
+  background: #fff;
+  border-color: #ccc;
+}
+.card-title {
+  color: var(--color-primary);
+}
+.main-color {
+  color: var(--foreground);
+}
+
+.main-bg {
+  background: var(--foreground) !important;
+}
+button.main-bg {
+  border-color: var(--foreground) !important;
+}
+.main-bg-100 {
+  background: rgb(68 92 75 / 10%) !important;
+}
+.menu :where(li) > :not(ul, .menu-title, details, .btn):active,
+.menu :where(li) > :not(ul, .menu-title, details, .btn).menu-active,
+.menu :where(li) > details > summary:active {
+  background-color: var(--foreground) !important;
+}
+.menu-horizontal li a {
+  font-size: 18px;
+  font-weight: 500;
+}
